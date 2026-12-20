@@ -9,7 +9,13 @@ To write a Python program to read a string from the user and then print it.
 3. Print the value stored in the variable.
 
 ## 🧾 Program
+```
+men_stepped_on_the_moon = input("Enter a value: ")
 
+print(men_stepped_on_the_moon)
+```
 ## Output
+<img width="1092" height="626" alt="image" src="https://github.com/user-attachments/assets/5cee8f61-2a58-4eff-a011-27c7f741f19d" />
 
 ## Result
+The code is executed Successfully!!
